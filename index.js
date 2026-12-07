@@ -1,8 +1,8 @@
 
 import readline from "readline"
 import { stdin as input, stdout as output } from "process"
-import convertMoment from "./moment.js"
-import convertManual from "./manual.js"
+import convertMoment from "./src/moment.js"
+import convertManual from "./src/manual.js"
 
 const rl = readline.createInterface({ input, output })
 
